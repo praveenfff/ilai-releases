@@ -6,6 +6,8 @@ answer them when they ask, review what they changed and ship it.
 | | Download | |
 |---|---|---|
 | **Windows** | **[Ilai-Setup.exe](https://github.com/infiotinc/Ilai/releases/latest/download/Ilai-Setup.exe)** | Windows 10 (1809 or newer) or 11, 64-bit |
+| **macOS** | **`ilai-<version>-macos-arm64.zip`** in [the latest release](https://github.com/infiotinc/Ilai/releases/latest) | Apple Silicon, macOS 14 or newer |
+| **Linux** | **`ilai-<version>-linux-x86_64.tar.gz`** or the `.deb` in [the latest release](https://github.com/infiotinc/Ilai/releases/latest) | x86_64, glibc 2.28 or newer |
 | **Handbook** | **[Ilai-Handbook.pdf](https://github.com/infiotinc/Ilai/releases/latest/download/Ilai-Handbook.pdf)** | Every feature, step by step |
 
 Ilai looks for updates by itself and tells you when one is out. [All releases](https://github.com/infiotinc/Ilai/releases)
@@ -23,20 +25,24 @@ Ilai looks for updates by itself and tells you when one is out. [All releases](h
   terminals with your shell. Attach images and files to an agent from your PC.
 - **A browser for agents.** On Windows, a browser inside Ilai that agents on the server drive: they test pages
   with it, and hand sign-ins to you.
+- **Yours to reshape.** `~/.config/ilai/ui.json` adds buttons, shapes the sidebar, gives you a slim second sidebar
+  (docks), a floating overlay and extension pages in place of pieces, and scales text, spacing and corners — applied
+  live. Extensions fill 25 slots, 11 panel regions and 15 replace tokens, add hooks, mentions, pickers, annotations
+  and settings fields, and each version can be restored.
 - **Fast.** Native and drawn on the GPU: no Electron, no webview. One small program that opens in a blink and uses no
   CPU when idle. 37 themes.
 
 ## Screenshots
 
-| Chat | Repository, Worktree and Folder cards |
+| Chat | The sidebar: devices, chats, worktrees and terminals |
 |---|---|
-| ![A Chat with the agent working and a tool call](screenshots/01-chat.png) | ![The sidebar with Repository, Worktree and Folder cards](screenshots/02-sidebar.png) |
+| ![A Chat with the agent working, tool calls and edited files](screenshots/01-chat.png) | ![The sidebar with This device, chats, worktrees and terminals](screenshots/02-sidebar.png) |
 
 | Changes | GitHub |
 |---|---|
 | ![The Changes tab showing a Git diff](screenshots/03-changes.png) | ![A GitHub pull request with conversation and checks](screenshots/04-github.png) |
 
-![Settings for the selected device](screenshots/05-settings.png)
+![Settings: General, with the sections down the side](screenshots/05-settings.png)
 
 ## Safe by design
 
